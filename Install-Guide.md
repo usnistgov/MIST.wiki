@@ -56,7 +56,7 @@ Note: _64-bit Windows systems should be able to run the FFTW version without add
  (If configure fails, additional compilers and/or libraries may be needed)
 
 4. Launch the Fiji MIST plugin
-5. Specify the FFTW library file in the _Advanced FFTW Options_ [FFTW options user guide](https://github.com/NIST-ISG/MIST/wiki/User-Guide#fftw-execution)  (default FFTW installation location is in /usr/local/lib)
+5. Specify the FFTW library file in the _Advanced FFTW Options_ [FFTW options user guide](https://github.com/USNISTGOV/MIST/wiki/User-Guide#fftw-execution)  (default FFTW installation location is in /usr/local/lib)
   1. Linux library name example: _libfftw3.so_ (or similar)
   2. MacOSX library name example: _libfftw3.dylib_ (or similar)
 6. You should now be able to launch MIST using FFTW
@@ -65,7 +65,7 @@ Note: _64-bit Windows systems should be able to run the FFTW version without add
 
 1. From the command-line: `sudo port install fftw-3`
 2. Launch the Fiji MIST plugin
-3. Specify the FFTW library file in the _Advanced FFTW Options_ [FFTW options user guide](https://github.com/NIST-ISG/MIST/wiki/User-Guide#fftw-execution)  (default FFTW installation location is in /usr/local/lib)
+3. Specify the FFTW library file in the _Advanced FFTW Options_ [FFTW options user guide](https://github.com/USNISTGOV/MIST/wiki/User-Guide#fftw-execution)  (default FFTW installation location is in /usr/local/lib)
   1. Linux library name example: _libfftw3.so_ (or similar)
   2. MacOSX library name example: _libfftw3.dylib_ (or similar)
 4. You should now be able to launch MIST using FFTW

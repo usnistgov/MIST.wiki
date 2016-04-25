@@ -180,7 +180,7 @@ Three potential solutions:
 
 If pre-filtering is used it is possible to generate a stitched image from the original images using the global positions computed from the filtered images. This is done by first stitching the filtered images \(to generate the global positions metadata file\) and then assembling together the stitched image from the original images and the global positions from the filtered images. See the question on [how to stitch from metadata](#how-to-stitch-from-metadata) for details on how to perform stitching from metadata.
 
-The developers are interested in problematic data sets. Issues with stitching can be submitted to nist-mist@nist.gov or [MIST Github Issues Page](https://github.com/NIST-ISG/MIST/issues).
+The developers are interested in problematic data sets. Issues with stitching can be submitted to nist-mist@nist.gov or [MIST Github Issues Page](https://github.com/USNISTGOV/MIST/issues).
 
 
 ***
@@ -198,7 +198,7 @@ If the resulting stitched image cannot be saved using MIST there are two ways to
 ## I installed the CUDA toolkit, but I am getting a CUDA Exception
 Installing the CUDA toolkit might require a restart after the installation completes. If you attempt to run the MIST CUDA stitching before performing the restart you might get a CUDA Initialization error. If this happens restart your machine to allow the CUDA device to be initialized when MIST starts.
 
-Alternatively, ensure that you have the correct version of the CUDA toolkit installed. See the [Install Guide](https://github.com/NIST-ISG/MIST/wiki/Install-Guide) for details.
+Alternatively, ensure that you have the correct version of the CUDA toolkit installed. See the [Install Guide](https://github.com/USNISTGOV/MIST/wiki/Install-Guide) for details.
 
 
 ***
@@ -218,12 +218,12 @@ Details are available by operating system:
 For Windows the correct FFTW library file should have been included with the plugin installation. To confirm this navigate to the folder where Fiji is installed. Then confirm the file "libfftw3.dll" exists in the path "lib" >> "fftw" in the directory Fiji is installed. The file might not be named exactly "libfftw3.dll", however it will always end in ".dll". If that file exists then confirm that MIST is pointing at that location in the advanced parameters tab. Open MIST, select the Advanced tab, select the FFTW **Stitching Program** type. Verify that **FFTW Library File** contains the path to the "libfftw3.dll" file you confirmed exists. Ensure the path does not just point to the correct folder, make sure that it points right at the library file. For example, "C:\\Fiji.app\\lib\\fftw\\libfftw3.dll".
 
 #### OSX
-For OSX (Mac) you must install FFTW before you are able to use the FFTW **Stitching Program** type. See the FFTW [installation guide](https://github.com/NIST-ISG/MIST/wiki/Install-Guide) for instructions on how to install FFTW.
+For OSX (Mac) you must install FFTW before you are able to use the FFTW **Stitching Program** type. See the FFTW [installation guide](https://github.com/USNISTGOV/MIST/wiki/Install-Guide) for instructions on how to install FFTW.
 
 Once FFTW in installed ensure that the **FFTW Library File** parameter under the MIST Advanced parameters tab points to the location where FFTW was installed. The library file should end with ".dylib". The default location for the FFTW library is in "/usr/local/lib".
 
 #### Linux
-For Linux you must install FFTW before you are able to use the FFTW Stitching Program type. See the FFTW [installation guide](https://github.com/NIST-ISG/MIST/wiki/Install-Guide) for instructions on how to install FFTW.
+For Linux you must install FFTW before you are able to use the FFTW Stitching Program type. See the FFTW [installation guide](https://github.com/USNISTGOV/MIST/wiki/Install-Guide) for instructions on how to install FFTW.
 
 Once FFTW in installed ensure that the "FFTW Library File" parameter under the MIST advanced parameters tab points to the location where FFTW was installed. The library file should end with ".so". The default location for the FFTW library is in "/usr/local/lib".
 
@@ -272,7 +272,7 @@ One of the MIST **Stitching Program** types is CUDA, which utilizes an NVidia GP
 
 ***
 ## I have a GPU in my machine but it is not showing up
-Under the MIST Advanced parameters tab select the CUDA **Stitching Program** type. Press the button labeled **Execute Device Query** to call the CUDA device query and find which GPUs the CUDA system can find connected. If you expect to see a GPU which does not show up, check that you have the proper version of the CUDA toolkit is installed. See [CUDA Install Guide](https://github.com/NIST-ISG/MIST/wiki/Install-Guide) for directions on how to install the CUDA toolkit version that is required. If the proper toolkit is installed and the GPU does not show up, the GPU might not have the required compute capability (compute capability of 3.0, Kepler architecture or newer), or it might not operate with CUDA in the manner MIST is expecting. Debugging GPU compatibility is beyond the scope of this FAQ.
+Under the MIST Advanced parameters tab select the CUDA **Stitching Program** type. Press the button labeled **Execute Device Query** to call the CUDA device query and find which GPUs the CUDA system can find connected. If you expect to see a GPU which does not show up, check that you have the proper version of the CUDA toolkit is installed. See [CUDA Install Guide](https://github.com/USNISTGOV/MIST/wiki/Install-Guide) for directions on how to install the CUDA toolkit version that is required. If the proper toolkit is installed and the GPU does not show up, the GPU might not have the required compute capability (compute capability of 3.0, Kepler architecture or newer), or it might not operate with CUDA in the manner MIST is expecting. Debugging GPU compatibility is beyond the scope of this FAQ.
 
 
 ***
@@ -338,7 +338,7 @@ The **Stage Repeatability** value can be entered into MIST under the advanced pa
 
 ***
 ## Submitting issue or bug report
-The code for MIST is being stored and managed on Github which has the functionality to report and track issues. To report a bug go to the [MIST Github page](https://github.com/NIST-ISG/MIST) and select "Issues" on the right hand side of the page. Or go directly to the [Issues page](https://github.com/NIST-ISG/MIST/issues). To create a new issue select the green "New Issue" button on the top right side of the page.
+The code for MIST is being stored and managed on Github which has the functionality to report and track issues. To report a bug go to the [MIST Github page](https://github.com/USNISTGOV/MIST) and select "Issues" on the right hand side of the page. Or go directly to the [Issues page](https://github.com/USNISTGOV/MIST/issues). To create a new issue select the green "New Issue" button on the top right side of the page.
 
 When posting in issue please be as specific as you can and if possible include the following data generated by MIST from the stitching experiment that encountered the error.
 

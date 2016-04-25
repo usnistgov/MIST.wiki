@@ -255,7 +255,7 @@ The MIST plugin consists of five tabs. Below, we outline each tab and discuss al
 
 > **Plan Location (or file)** - The location to load FFTW plans. If a file is specified, the file will be used when loading the plan. This path is also used for saving plans.
 
-> _Note: [FFTW installation instructions](https://github.com/NIST-ISG/MIST/wiki/Install-Guide#fftw-installation)_
+> _Note: [FFTW installation instructions](https://github.com/USNISTGOV/MIST/wiki/Install-Guide#fftw-installation)_
 
 ***
 ##### CUDA Execution
@@ -270,7 +270,7 @@ The MIST plugin consists of five tabs. Below, we outline each tab and discuss al
 > **GPU Table** - Displays all available GPUs found on the machine. To use one (or more) GPUs, click the check box in the **Selected?** column.
 > _Note: GPUs have limited memories, it is recommended to use GPUs with at least 1 GB of graphics memory depending on the size of the image grid._
 
-> _Note: [CUDA Installation instructions](https://github.com/NIST-ISG/MIST/wiki/Install-Guide#cuda-installation)_
+> _Note: [CUDA Installation instructions](https://github.com/USNISTGOV/MIST/wiki/Install-Guide#cuda-installation)_
 
 ***
 
