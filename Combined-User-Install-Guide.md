@@ -237,7 +237,7 @@ The MIST plugin consists of five tabs. Below, we outline each tab and discuss al
 
 > **Vertical overlap** - Sets the vertical overlap variable when computing the global optimization. This value is used to filter translations as good or bad. Good translations are used to identify the optimal starting position for the hill climbing algorithm. Setting this value can improve the accuracy of the image mosaic. This value is specified in percent. The value must be between 0 and 100.
 
-> **Overlap uncertainty** - Sets the overlap uncertainty variable when computing the global optimization. This value is used to specify the range when filtering translations as good or bad. It is used in conjunction with the horizontal and vertical overlap variables. This value is specified in percent. The value must be between 0 and 100. This value should generally not exceed 10. (Default: 5)
+> **Overlap uncertainty** - Sets the overlap uncertainty variable when computing the global optimization. This value is used to specify the range when filtering translations as good or bad. It is used in conjunction with the horizontal and vertical overlap variables. This value is specified in percent. The value must be between 0 and 100. This value should generally not exceed 10. (Default: 3)
 
 > **Use BioFormats Image Reader?** - Specifies whether to use the BioFormats image reader as opposed to the ImageJ image reader. The ImageJ reader supports most common image file types and is faster than BioFormats. If the ImageJ reader cannot read an image being stitched, try using BioFormats as it supports more image types.
 
@@ -620,7 +620,7 @@ To preview a zero percent overlap mosaic go to the Output tab in the GUI and sel
 If the zero percent overlap is taking too long to generate you can define a sub-grid using the Subgrid tab and the preview will only be generated for the subgrid.
 
 #### Unexpected Image Overlap Variability
-The image tiles must be arranged in a rectangular grid and overlap with each other. The advanced parameter percent **Overlap Uncertainty** \(default: 5%\) reflects the uncertainty in the overlap between image tiles.
+The image tiles must be arranged in a rectangular grid and overlap with each other. The advanced parameter percent **Overlap Uncertainty** \(default: 3%\) reflects the uncertainty in the overlap between image tiles.
 
 Set the **Overlap Uncertainty** to reflect the variability in the overlaps between images in your dataset.
 
