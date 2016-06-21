@@ -132,12 +132,12 @@ The MIST plugin consists of five tabs. Below, we outline each tab and discuss al
 > **Output Directory** - Specifies the location to save images and run statistics.
 
 > Files that are saved:
-> * **{namePrefix}**stitched-**{#}**.tiff
+> * **{namePrefix}**stitched-**{#}**.tif
 > * **{namePrefix}**statistics.txt
-> * global-positions-**{#}**.txt
-> * relative-positions-**{#}**.txt
-> * relative-positions-no-optimization-**{#}**.txt
-> * hillclimb-startings-positions-**{#}**.txt
+> * **{namePrefix}**log.txt
+> * **{namePrefix}**global-positions-**{#}**.txt
+> * **{namePrefix}**relative-positions-**{#}**.txt
+> * **{namePrefix}**relative-positions-no-optimization-**{#}**.txt
 >         {namePrefix} - the prefix used in "Filename Prefix"
 >         {#} - The timeslice number (0 if no timeslices are used)
 
