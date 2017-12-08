@@ -1,9 +1,9 @@
 #MIST FAQ
 
 ##Contents
-1. [My image filename pattern does not work](#my-image-filename-pattern-does-not-work)
-2. [MIST encountered an Out of Memory problem](#mist-encountered-an-out-of-memory-problem)
-3. [What image types can MIST handle](#what-image-types-can-mist-handle)
+1. [What image types can MIST handle](#what-image-types-can-mist-handle)
+2. [My image filename pattern does not work](#my-image-filename-pattern-does-not-work)
+3. [MIST encountered an Out of Memory problem](#mist-encountered-an-out-of-memory-problem)
 4. [My stitching results look incorrect](#my-stitching-results-look-incorrect)
 5. [What if the output stitched image is too big to be saved](#what-if-the-output-stitched-image-is-too-big-to-be-saved)
 6. [I installed the CUDA toolkit, but I am getting a CUDA Exception](#i-installed-the-cuda-toolkit-but-i-am-getting-a-cuda-exception)
@@ -18,6 +18,11 @@
 15. [Submitting issue or bug report](#submitting-issue-or-bug-report)
 
 
+***
+## What image types can MIST handle
+Any image type that Fiji/ImageJ can read. MIST uses the ImageJ image reader contained within Fiji/ImageJ. The relevant ImageJ image types and formats documentation can be found online in the ImageJ documentation. [ImageJ Documentation on Image Types](http://imagej.nih.gov/ij/docs/guide/146-7.html).
+
+All image tiles being stitched must be the same size (width, height, and color depth). MIST does not support stitching images of varying sizes within the same grid.
 
 
 ***
@@ -129,11 +134,6 @@ GPU Memory Required (MB) = 8**s**\(min\(**w**,**h**\) + **n** + 2\) + 24**s** + 
 The CUDA mode has two types of memory, pinned memory that exists on both the GPU and the CPU and GPU resident memory. In addition to the pinned memory, the CUDA version needs enough CPU side memory to hold the pixel data for each image tile in the memory pool. For pinned memory, there are two double (or singel) precision arrays the size of the images, and two integer arrays the size of the images. This memory is per GPU, not per memory pool element. The GPU resident memory required consists of four double (or single) precision arrays the same size of the images and one double (or single) complex array the size of the image per memory pool element. The size of the memory pool is defined by the size of the image grid, min(gridHeight, gridWidth) + 2. On the CPU side, one image tile (at 16bit precision) needs to be stored per memory pool element.
 
 Unlike the Java mode, CUDA allocates native memory on the GPU in addition to memory within the JVM.
-
-
-***
-## What image types can MIST handle
-Any image type that Fiji/ImageJ can read. MIST uses the ImageJ image reader contained within Fiji/ImageJ. The relevant ImageJ image types and formats documentation can be found online in the ImageJ documentation. [ImageJ Documentation on Image Types](http://imagej.nih.gov/ij/docs/guide/146-7.html).
 
 
 ***
