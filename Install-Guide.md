@@ -82,7 +82,7 @@ CUDA is the Compute Unified Device Architecture and is a language developed by N
 
 Once the CUDA toolkit is installed a computer restart might be required before stitching can take advantage of your GPU.
 
-### CUDA Toolkit v6.5 installation on Windows/Linux/MacOSX
+### CUDA Toolkit v9.0 installation on Windows/Linux/MacOSX
 
 1. Download CUDA toolkit v9.0 for the appropriate operating system version [CUDA Toolkit 9.0](https://developer.nvidia.com/cuda-90-download-archive)
 2. Install the CUDA Tookit
