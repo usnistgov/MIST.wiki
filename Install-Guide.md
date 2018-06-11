@@ -93,7 +93,7 @@ Once the CUDA toolkit is installed a computer restart might be required before s
 4. Open Fiji and run MIST plugin
 5. CUDA option should be available in the MIST plugin.
 
-### How to modify MIST to use an older or newer version of CUDA?
+### How to modify MIST to use an older or newer version of CUDA
 
 1. (Optional/Recommended) Download [Intellij](https://www.jetbrains.com/idea/)
 2. Clone 'https://github.com/usnistgov/MIST.git' onto your machine (Can be done within Intellij)
