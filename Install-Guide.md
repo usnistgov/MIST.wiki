@@ -76,15 +76,15 @@ CUDA is the Compute Unified Device Architecture and is a language developed by N
 
 **Requirements:**
 
-1. NVIDIA GPU installed on your system (compute capability 3.0 or better, equivalent to Kepler architecture or newer)
-2. CUDA toolkit version 6.5
+1. NVIDIA GPU installed on your system (compute capability 3.0 or better, equivalent to Kepler architecture or newer, currently Volta-class GPUs have undefined behavior)
+2. CUDA toolkit version 9.0
 3. Fiji 64-bit
 
 Once the CUDA toolkit is installed a computer restart might be required before stitching can take advantage of your GPU.
 
 ### CUDA Toolkit v6.5 installation on Windows/Linux/MacOSX
 
-1. Download CUDA toolkit v6.5 for the appropriate operating system version [CUDA Toolkit 6.5](https://developer.nvidia.com/cuda-toolkit-65)
+1. Download CUDA toolkit v9.0 for the appropriate operating system version [CUDA Toolkit 9.0](https://developer.nvidia.com/cuda-90-download-archive)
 2. Install the CUDA Tookit
   1. For Windows: Launch the executable and complete the installation
   2. For MacOSX: [Toolkit MacOSX installation guide](http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-mac-os-x/index.html#axzz34MbYZuma)
@@ -92,3 +92,17 @@ Once the CUDA toolkit is installed a computer restart might be required before s
 3. Restart your computer
 4. Open Fiji and run MIST plugin
 5. CUDA option should be available in the MIST plugin.
+
+### How to modify MIST to use an older or newer version of CUDA?
+
+1. (Optional/Recommended) Download [Intellij](https://www.jetbrains.com/idea/)
+2. Clone 'https://github.com/usnistgov/MIST.git' onto your machine (Can be done within Intellij)
+3. Open pom.xml and edit the dependency entries for jcuda and jcufft to desired version number ([Available versions](https://mvnrepository.com/artifact/org.jcuda/jcuda))
+4. Reload/Update Imports for Maven
+5. Extract jcuda and jcufft native libraries from "<path/to/home>/.m2/repositories/org/jcuda" for both "jcuda-natives" and "jcufft-natives"
+6. Add extracted libraries into "<MIST_HOME>/lib/jcuda" (dll for Windows and .so for Linux)
+7. Generate project files (In IntelliJ "Build/Build Artifacts/All Artifacts")
+8. Copy contents of "<MIST_HOME>/out/artifacts/MIST_Fiji" into Fiji.app
+9. Copy native libraries from "<MIST_HOME>/lib/jcuda" into "Fiji.app/lib/jcuda"
+10. Launch Fiji and it should now use the new versions of JCuda
+
