@@ -8,6 +8,7 @@
   2. [Output Parameters](#output-parameters)
   3. [Subgrid Parameters](#subgrid-parameters)
   4. [Advanced Parameters](#advanced-parameters)
+
     1. [Java Execution](#java-execution)
     2. [FFTW Execution](#fftw-execution)
     3. [CUDA Execution](#cuda-execution)
