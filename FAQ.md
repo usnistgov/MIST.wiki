@@ -1,6 +1,6 @@
-#MIST FAQ
+# MIST FAQ
 
-##Contents
+## Contents
 1. [What image types can MIST handle](#what-image-types-can-mist-handle)
 2. [My image filename pattern does not work](#my-image-filename-pattern-does-not-work)
 3. [MIST encountered an Out of Memory problem](#mist-encountered-an-out-of-memory-problem)
