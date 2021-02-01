@@ -374,21 +374,23 @@ Installing the plugin into [Fiji](http://fiji.sc/Fiji) is simplified using Fiji'
 ### Update Site Installation
 
 1. Open Fiji
-2. Help >> Update Fiji
+2. Help >> Update Fiji (or "Update...")
 3. Manage update sites
 4. Activate **MIST** by selecting check box
 5. Close and Apply Changes
-6. Plugin is installed in Plugin >> Stitching >> MIST
+6. Restart Fiji
+7. Plugin is installed in Plugin >> Stitching >> MIST
 
 Or
 
 1. Open Fiji
-2. Help >> Update Fiji
+2. Help >> Update Fiji (or "Update...")
 3. Manage update sites
 4. Click "Add"
 5. Enter Name: "MIST" and URL: http://sites.imagej.net/NIST-ISG-MIST/
 6. Close and Apply Changes
-7. Plugin is installed in Plugin >> Stitching >> MIST
+7. Restart Fiji
+8. Plugin is installed in Plugin >> Stitching >> MIST
 
 ### Manual Installation
 
