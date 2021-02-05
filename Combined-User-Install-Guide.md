@@ -368,7 +368,7 @@ The MIST plugin consists of five tabs. Below, we outline each tab and discuss al
 ***
 # MIST Plugin Installation
 
-Installing the plugin into [Fiji](http://fiji.sc/Fiji) is simplified using Fiji's update site manager. If the machine is not configured for the network then please refer to the [manual installation](#manual-installation).
+Installing the plugin into [Fiji](http://fiji.sc/Fiji) is simplified using Fiji's update site manager. If the machine is not configured for the network then please refer to the [manual installation](#manual-installation). An example of how to install using Fiji's update site manager can be found [HERE](https://imagej.net/How_to_follow_a_3rd_party_update_site). Detailed instructions for installing MIST using the update site are below.
 
 
 ### Update Site Installation
