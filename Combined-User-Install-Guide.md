@@ -394,7 +394,7 @@ Or
 
 ### Manual Installation
 
-1. Download the latest version of the MIST plugin from [MIST Plugin Download](https://isg.nist.gov/deepzoomweb/resources/csmet/pages/image_stitching/downloads/MIST-plugin.zip)
+1. Download the latest version of the MIST plugin from [MIST Plugin Download](https://isg.nist.gov/deepzoomweb/resources/csmet/pages/image_stitching/downloads/MIST_Fiji_plugin.zip)
 2. Extract the contents of the zip file into your Fiji.app folder
 3. Restart Fiji
 4. Plugin is installed in Plugins >> Stitching >> MIST
