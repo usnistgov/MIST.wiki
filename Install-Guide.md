@@ -108,3 +108,15 @@ Once the CUDA toolkit is installed a computer restart might be required before s
 9. Copy native libraries from "<MIST_HOME>/lib/jcuda" into "Fiji.app/lib/jcuda"
 10. Launch Fiji and it should now use the new versions of JCuda
 
+## Compilation from source
+
+1. (Optional/Recommended) Download [Intellij](https://www.jetbrains.com/idea/)
+2. Clone 'https://github.com/usnistgov/MIST.git' onto your machine (Can be done within Intellij)
+3. Reload/Update Maven
+4. Run maven package (mvn package) for MIST. This will generate three jar files in a newly created target directory.
+5. Navigate to MIST/target directory. Execute using "java -jar MIST_-<major>.<minor>-jar-with-dependencies.jar"
+
+If you receive a warning about 32-bit execution, please install a 64-bit version of java, and run using that version.
+
+For instructions on how to execute MIST from command-line: 
+
