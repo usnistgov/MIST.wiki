@@ -353,4 +353,5 @@ Required parameters (note some parameters change depending on if the pattern is 
 Example execution:
 java.exe -jar MIST_-2.1-jar-with-dependencies.jar --filenamePattern img_r{rrr}_c{ccc}.tif --filenamePatternType ROWCOL --gridHeight 5 --gridWidth 5 --gridOrigin UR --imageDir C:\Users\user\Downloads\Small_Fluorescent_Test_Dataset\image-tiles --startCol 1 --startRow 1 --programType FFTW --fftwLibraryFilename libfftw3f.dll --fftwLibraryName libfftw3f --fftwLibraryPath C:\Users\user\apps\Fiji.app\lib\fftw
 
+Example execution uses dataset: https://github.com/usnistgov/MIST/wiki/testdata/Small_Fluorescent_Test_Dataset.zip
 ```
