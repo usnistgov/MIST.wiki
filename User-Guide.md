@@ -328,3 +328,29 @@ Once you have docker installed, you can use the docker run example script in the
 [https://github.com/usnistgov/MIST/blob/master/docker_example.sh](https://github.com/usnistgov/MIST/blob/master/docker_example.sh)
 
 The valid args for the command line tool are included in that example script.
+
+***
+### Command-line Execution of MIST
+In order to use MIST from the command-line you will need to follow these installation instructions to build the executable Jar file: [https://github.com/usnistgov/MIST/wiki/Install-Guide#compilation-from-source](https://github.com/usnistgov/MIST/wiki/Install-Guide#compilation-from-source).
+
+Required parameters (note some parameters change depending on if the pattern is row-column or sequential):
+```
+1. --filenamePattern <string containing filename pattern>
+2. --filenamePatternType <ROWCOL/SEQUENTIAL>
+3a. --gridOrigin <UL/UR/LL/LR>  -- Required only for ROWCOL or SEQUENTIAL
+3b. --gridDirection <VERTICALCOMBING/VERTICALCONTINUOUS/HORIZONTALCOMBING/HORIZONTALCONTINUOUS> -- Required only for SEQUENTIAL
+4. --gridHeight <#>
+5. --gridWidth <#>
+6. --imageDir <PathToImageDir>
+7a. --startCol <#> -- Required only for ROWCOL
+7b. --startRow <#> -- Required only for ROWCOL
+7c. --startTile <R> -- Required only for SEQUENTIAL
+8. --programType <AUTO/JAVA/FFTW> -- Highly recommend using FFTW
+9. --fftwLibraryFilename libfftw3f.dll -- Required for FFTW program type
+9a. --fftwLibraryName libfftw3f -- Required for FFTW program type
+9b. --fftwLibraryPath <path/to/library> -- Required for FFTW program type
+
+Example execution:
+java.exe -jar MIST_-2.1-jar-with-dependencies.jar --filenamePattern img_r{rrr}_c{ccc}.tif --filenamePatternType ROWCOL --gridHeight 5 --gridWidth 5 --gridOrigin UR --imageDir C:\Users\user\Downloads\Small_Fluorescent_Test_Dataset\image-tiles --startCol 1 --startRow 1 --programType FFTW --fftwLibraryFilename libfftw3f.dll --fftwLibraryName libfftw3f --fftwLibraryPath C:\Users\user\apps\Fiji.app\lib\fftw
+
+```
