@@ -14,6 +14,7 @@
   5. [Help](#help)
 3. [MIST Status Frame](#mist-status-frame)
 4. [Docker Execution of MIST](#docker-execution-of-mist)
+5. [Command-line Execution of MIST](#command-line-execution-of-mist)
 
 ***
 
