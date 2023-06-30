@@ -13,6 +13,7 @@
     3. [CUDA Execution](#cuda-execution)
   5. [Help](#help)
 3. [MIST Status Frame](#mist-status-frame)
+4. [Docker Execution of MIST](#docker-execution-of-mist)
 
 ***
 
@@ -311,3 +312,19 @@ The MIST plugin consists of five tabs. Below, we outline each tab and discuss al
 
 ***
 \* - required in order to start stitching
+
+
+
+***
+### Docker Execution of MIST
+To use MIST outside of Fiji, you need to obtain a copy of the jar file with all the dependencies built in (as opposed to relying on Fiji). The easiest way to do so is to use the Docker container. 
+
+[https://hub.docker.com/r/wipp/mist](https://hub.docker.com/r/wipp/mist)
+
+Setting up docker on your system will likely be easier than downloading the java code, configuring the project, and compiling a jar file with all of the required dependencies. 
+
+Once you have docker installed, you can use the docker run example script in the repo to run MIST outside of Fiji.
+
+[https://github.com/usnistgov/MIST/blob/master/docker_example.sh](https://github.com/usnistgov/MIST/blob/master/docker_example.sh)
+
+The valid args for the command line tool are included in that example script.
