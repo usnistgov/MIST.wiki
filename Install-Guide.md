@@ -118,5 +118,5 @@ Once the CUDA toolkit is installed a computer restart might be required before s
 
 If you receive a warning about 32-bit execution, please install a 64-bit version of java, and run using that version.
 
-For instructions on how to execute MIST from command-line: 
+For instructions on how to execute MIST from command-line: [https://github.com/usnistgov/MIST/wiki/User-Guide#command-line-execution-of-mist](https://github.com/usnistgov/MIST/wiki/User-Guide#command-line-execution-of-mist)
 
