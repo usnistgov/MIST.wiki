@@ -74,6 +74,8 @@ Note: _64-bit Windows systems should be able to run the FFTW version without add
 
 # CUDA Installation
 
+## Due to GPU architectural changes, we no longer support the CUDA version of MIST.
+
 CUDA is the Compute Unified Device Architecture and is a language developed by NVIDIA. It is used to execute code on NVIDIA GPUs to obtain high performance.
 
 **Requirements:**
