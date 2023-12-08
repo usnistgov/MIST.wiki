@@ -339,7 +339,7 @@ Required parameters (note some parameters change depending on if the pattern is 
 1. --filenamePattern <string containing filename pattern>
 2. --filenamePatternType <ROWCOL/SEQUENTIAL>
 3a. --gridOrigin <UL/UR/LL/LR>  -- Required only for ROWCOL or SEQUENTIAL
-3b. --gridDirection <VERTICALCOMBING/VERTICALCONTINUOUS/HORIZONTALCOMBING/HORIZONTALCONTINUOUS> -- Required only for SEQUENTIAL
+3b. --numberingPattern <VERTICALCOMBING/VERTICALCONTINUOUS/HORIZONTALCOMBING/HORIZONTALCONTINUOUS> -- Required only for SEQUENTIAL
 4. --gridHeight <#>
 5. --gridWidth <#>
 6. --imageDir <PathToImageDir>
